@@ -1,1 +1,10 @@
-{"functions":{"api/analyze.js":{"maxDuration":300}}}
+{
+  "functions": {
+    "api/analyze.js": {
+      "maxDuration": 300
+    },
+    "api/deullim-actions.js": {
+      "maxDuration": 300
+    }
+  }
+}
