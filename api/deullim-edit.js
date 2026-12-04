@@ -1,6 +1,6 @@
 // Deullim-only text interpretation. No user media is sent; credentials stay server-side.
 const {createHmac,timingSafeEqual}=require('node:crypto');
-const ALLOWED=new Set(['https://scenesound-check-20261201.smit-2026-bm-0290.chatgpt.site','http://127.0.0.1:8010']);
+const ALLOWED=new Set(['https://scenesound-check-20261201.smit-2026-bm-0290.chatgpt.site','https://deullim-mvp.vercel.app','http://127.0.0.1:8010']);
 const types=['delete','enabled','playhead','next-cut','observed','before-voice','move','position','duration-delta','gain','gain-to','soften','replace'];
 const kinds=['footsteps','door_open','door_close','knock','object_place','impact','clap','water','cloth','scratch','manual'];
 const rates=new Map(),plans=new Map();
