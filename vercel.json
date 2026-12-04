@@ -5,6 +5,9 @@
     },
     "api/deullim-actions.js": {
       "maxDuration": 300
+    },
+    "api/deullim-edit.js": {
+      "maxDuration": 60
     }
   }
 }
